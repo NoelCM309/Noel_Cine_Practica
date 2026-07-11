@@ -1,0 +1,139 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffe4ec;
+    color: #6d214f;
+}
+
+.encabezado{
+    background: #ff4fa3;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.encabezado h1{
+    margin: 0;
+    font-size: 32px;
+}
+
+.encabezado p{
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.contenedor{
+    width: min(900px,90%);
+    margin: 35px auto;
+}
+
+.tarjeta{
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.tarjeta h2,
+.tarjeta h3{
+    color: #ff1493;
+}
+
+.descripcion{
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.campo{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.campo label{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.campo input{
+    width: 130px;
+    padding: 10px;
+    border: 2px solid #ff69b4;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+.botones-genero{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 12px;
+}
+
+.botones-genero button{
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #ffc1e3;
+    color: #c2185b;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.botones-genero button:hover{
+    background: #ff1493;
+    color: white;
+}
+
+.resultado{
+    margin-top: 30px;
+    padding: 20px;
+    background: #ffe4f2;
+    border-left: 6px solid #ff1493;
+}
+
+#recomendacion{
+    font-size: 28px;
+    color: #d81b60;
+    font-weight: bold;
+}
+
+.error{
+    color: red;
+    font-weight: bold;
+}
+
+footer{
+    background: #ffb6d9;
+    padding: 18px;
+    text-align: center;
+    color: #880e4f;
+    margin-top: 40px;
+}
+
+@media(max-width:700px){
+
+    .botones-genero{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:430px){
+
+    .botones-genero{
+        grid-template-columns: 1fr;
+    }
+
+    .campo{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
